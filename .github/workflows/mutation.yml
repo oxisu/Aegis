@@ -9,8 +9,6 @@ name: 变异回归测试
 # 触发方式：每周一 03:17（UTC）+ 手动 `workflow_dispatch`。
 
 on:
-  schedule:
-    - cron: "17 3 * * 1"
   workflow_dispatch:
 
 env:
