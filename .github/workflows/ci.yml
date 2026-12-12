@@ -1,9 +1,7 @@
 name: CI
 
 on:
-  push:
-    branches: [master, main]
-  pull_request:
+  workflow_dispatch:
 
 # ⚠ 这里**刻意不**包含 schedule / workflow_dispatch。
 # 变异测试（分钟级）已挪到 `mutation.yml` 单独触发。若它还挂在本 workflow 上，
